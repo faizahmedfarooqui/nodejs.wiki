@@ -1,5 +1,3 @@
-#### This repo is under construction!
-
 # A Boilerplate built in NodeJS without using NPM
 
 ## List of things, this repository contains:
